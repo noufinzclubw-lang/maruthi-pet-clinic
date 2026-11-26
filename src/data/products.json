@@ -1,0 +1,236 @@
+[
+  {
+    "id": "pedigree-adult-chicken-vegetables",
+    "name": "Pedigree Adult Dog Food - Chicken & Vegetables",
+    "brand": "Pedigree",
+    "category": "Food",
+    "description": "Complete and balanced dry food packed with essential vitamins, zinc, and Omega-6 for healthy skin and lustrous coat. Specially formulated for adult dogs.",
+    "image": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=800&q=80",
+    "badge": "Bestseller",
+    "featured": true,
+    "variants": [
+      {
+        "id": "ped-adult-1-2kg",
+        "name": "1.2 kg",
+        "weightOrSize": "1.2 kg pack",
+        "price": 370,
+        "inStock": true
+      },
+      {
+        "id": "ped-adult-3kg",
+        "name": "3 kg",
+        "weightOrSize": "3 kg pack",
+        "price": 860,
+        "inStock": true
+      },
+      {
+        "id": "ped-adult-10kg",
+        "name": "10 kg",
+        "weightOrSize": "10 kg bag",
+        "price": 2450,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "pedigree-puppy-chicken-milk",
+    "name": "Pedigree Puppy Food - Chicken & Milk",
+    "brand": "Pedigree",
+    "category": "Food",
+    "description": "Formulated with DHA, calcium, and prebiotics to support optimal brain development, robust teeth, and strong immunity for growing puppies up to 12 months.",
+    "image": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80",
+    "badge": "Popular",
+    "featured": true,
+    "variants": [
+      {
+        "id": "ped-pup-1-2kg",
+        "name": "1.2 kg",
+        "weightOrSize": "1.2 kg pack",
+        "price": 395,
+        "inStock": true
+      },
+      {
+        "id": "ped-pup-3kg",
+        "name": "3 kg",
+        "weightOrSize": "3 kg pack",
+        "price": 930,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "breathable-pet-carrier-bag",
+    "name": "Airline-Approved Breathable Travel Pet Carrier Bag",
+    "brand": "Maruthi Essentials",
+    "category": "Bags & Carriers",
+    "description": "Ergonomic, lightweight carrier with 4-side breathable mesh ventilation, safety tether clip, plush removable fleece pad, and water-resistant oxford fabric. Perfect for clinic visits and car trips.",
+    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+    "badge": "Top Rated",
+    "featured": true,
+    "variants": [
+      {
+        "id": "carrier-medium",
+        "name": "Medium (Up to 6 kg)",
+        "weightOrSize": "43 x 28 x 28 cm",
+        "price": 1450,
+        "inStock": true
+      },
+      {
+        "id": "carrier-large",
+        "name": "Large (Up to 10 kg)",
+        "weightOrSize": "50 x 32 x 32 cm",
+        "price": 1850,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "cat-space-capsule-backpack",
+    "name": "Panoramic Bubble Window Pet Backpack",
+    "brand": "Maruthi Essentials",
+    "category": "Bags & Carriers",
+    "description": "Transparent dome space capsule backpack for cats and toy puppies. Built-in air ventilation holes, safety buckle, and comfortable shoulder straps for stress-free vet visits.",
+    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+    "badge": "Trending",
+    "featured": false,
+    "variants": [
+      {
+        "id": "backpack-standard",
+        "name": "Standard (Cats up to 7 kg)",
+        "weightOrSize": "One Size",
+        "price": 1690,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "fiprofort-plus-spot-on",
+    "name": "Fiprofort Plus Spot-On Flea & Tick Treatment",
+    "brand": "Savavet",
+    "category": "Health & Supplements",
+    "description": "Fast-acting, long-lasting topical protection that breaks the flea and tick life cycle. Recommended by veterinary doctors for humid hill stations like Kumily and Thekkady.",
+    "image": "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=800&q=80",
+    "badge": "Vet Recommended",
+    "featured": true,
+    "variants": [
+      {
+        "id": "fipro-small",
+        "name": "Small Dogs (Up to 10 kg)",
+        "weightOrSize": "0.67 ml pipette",
+        "price": 240,
+        "inStock": true
+      },
+      {
+        "id": "fipro-medium",
+        "name": "Medium Dogs (10 - 20 kg)",
+        "weightOrSize": "1.34 ml pipette",
+        "price": 290,
+        "inStock": true
+      },
+      {
+        "id": "fipro-large",
+        "name": "Large Dogs (20 - 40 kg)",
+        "weightOrSize": "2.68 ml pipette",
+        "price": 360,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "calcium-phosphorus-chewable-tablets",
+    "name": "Calci-Pet Daily Calcium & Phosphorus Tablets",
+    "brand": "Virbac",
+    "category": "Health & Supplements",
+    "description": "Delicious palatable chewable tablets fortified with Vitamin D3 to ensure strong bone mineralization, healthy joints, and proper dental development in pups and lactating mothers.",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
+    "badge": "Daily Essential",
+    "featured": false,
+    "variants": [
+      {
+        "id": "calci-60tabs",
+        "name": "Bottle of 60 Tabs",
+        "weightOrSize": "60 Chewable Tablets",
+        "price": 320,
+        "inStock": true
+      },
+      {
+        "id": "calci-120tabs",
+        "name": "Bottle of 120 Tabs",
+        "weightOrSize": "120 Chewable Tablets",
+        "price": 580,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "gentle-deshedding-grooming-brush",
+    "name": "Self-Cleaning Deshedding Slicker Brush",
+    "brand": "Maruthi Groom",
+    "category": "Grooming",
+    "description": "Fine curved stainless steel bristles with coated tips that massage skin while effectively removing up to 95% of loose undercoat. One-click button releases trapped hair instantly.",
+    "image": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80",
+    "badge": "Staff Pick",
+    "featured": true,
+    "variants": [
+      {
+        "id": "brush-standard",
+        "name": "Universal Medium/Large",
+        "weightOrSize": "Standard",
+        "price": 490,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "chlorhexidine-medicated-pet-shampoo",
+    "name": "Antiseptic & Antifungal Medicated Pet Shampoo",
+    "brand": "Biogroom",
+    "category": "Grooming",
+    "description": "Formulated with 2% Chlorhexidine Gluconate and Ketoconazole to soothe itchy skin, clear bacterial dermatitis, and prevent fungal infections in humid weather.",
+    "image": "https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?auto=format&fit=crop&w=800&q=80",
+    "badge": "Medicated",
+    "featured": false,
+    "variants": [
+      {
+        "id": "shampoo-200ml",
+        "name": "200 ml Bottle",
+        "weightOrSize": "200 ml",
+        "price": 380,
+        "inStock": true
+      },
+      {
+        "id": "shampoo-500ml",
+        "name": "500 ml Economy Bottle",
+        "weightOrSize": "500 ml",
+        "price": 750,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "id": "reflective-padded-dog-harness-leash",
+    "name": "No-Pull Reflective Chest Harness & Leash Set",
+    "brand": "Maruthi Gear",
+    "category": "Accessories",
+    "description": "Heavy-duty nylon harness with breathable air-mesh padding, dual leash attachment rings (chest & back), and 3M luminous reflective threads for evening walks along Kumily roads.",
+    "image": "https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?auto=format&fit=crop&w=800&q=80",
+    "badge": "Safety First",
+    "featured": false,
+    "variants": [
+      {
+        "id": "harness-m",
+        "name": "Medium (Beagle, Cocker Spaniel)",
+        "weightOrSize": "Chest 52-60 cm",
+        "price": 690,
+        "inStock": true
+      },
+      {
+        "id": "harness-l",
+        "name": "Large (Labrador, Golden Retriever)",
+        "weightOrSize": "Chest 60-78 cm",
+        "price": 850,
+        "inStock": true
+      }
+    ]
+  }
+]
