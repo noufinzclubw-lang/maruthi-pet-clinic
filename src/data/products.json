@@ -1,12 +1,12 @@
 [
   {
     "id": "pedigree-adult-chicken-vegetables",
-    "name": "Pedigree Adult Dog Food - Chicken & Vegetables",
+    "name": "Pedigree Adult Chicken & Vegetables",
     "brand": "Pedigree",
     "category": "Food",
     "description": "Complete and balanced dry food packed with essential vitamins, zinc, and Omega-6 for healthy skin and lustrous coat. Specially formulated for adult dogs.",
-    "image": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=800&q=80",
-    "badge": "Bestseller",
+    "image": "/images/products/pedigree-adult.png",
+    "badge": "Available to enquire",
     "featured": true,
     "variants": [
       {
@@ -34,12 +34,12 @@
   },
   {
     "id": "pedigree-puppy-chicken-milk",
-    "name": "Pedigree Puppy Food - Chicken & Milk",
+    "name": "Pedigree Puppy Chicken & Milk",
     "brand": "Pedigree",
     "category": "Food",
     "description": "Formulated with DHA, calcium, and prebiotics to support optimal brain development, robust teeth, and strong immunity for growing puppies up to 12 months.",
-    "image": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80",
-    "badge": "Popular",
+    "image": "/images/products/pedigree-puppy.png",
+    "badge": "Available to enquire",
     "featured": true,
     "variants": [
       {
@@ -59,13 +59,13 @@
     ]
   },
   {
-    "id": "breathable-pet-carrier-bag",
-    "name": "Airline-Approved Breathable Travel Pet Carrier Bag",
-    "brand": "Maruthi Essentials",
+    "id": "soft-sided-pet-carrier",
+    "name": "Soft-Sided Pet Carrier",
+    "brand": "Sample Collection",
     "category": "Bags & Carriers",
-    "description": "Ergonomic, lightweight carrier with 4-side breathable mesh ventilation, safety tether clip, plush removable fleece pad, and water-resistant oxford fabric. Perfect for clinic visits and car trips.",
-    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
-    "badge": "Top Rated",
+    "description": "Ergonomic, lightweight carrier in olive sage green with breathable mesh ventilation windows, carrying handles, shoulder strap, and front paw emblem.",
+    "image": "/images/products/soft-sided-carrier.png",
+    "badge": "Available to enquire",
     "featured": true,
     "variants": [
       {
@@ -85,20 +85,27 @@
     ]
   },
   {
-    "id": "cat-space-capsule-backpack",
-    "name": "Panoramic Bubble Window Pet Backpack",
-    "brand": "Maruthi Essentials",
+    "id": "classic-pet-travel-crate",
+    "name": "Classic Pet Travel Crate",
+    "brand": "Sample Collection",
     "category": "Bags & Carriers",
-    "description": "Transparent dome space capsule backpack for cats and toy puppies. Built-in air ventilation holes, safety buckle, and comfortable shoulder straps for stress-free vet visits.",
-    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
-    "badge": "Trending",
-    "featured": false,
+    "description": "Durable heavy-duty hard-shell plastic travel crate with secure metal wire front gate, side ventilation slits, and top ergonomic handle for safe pet transport.",
+    "image": "/images/products/classic-travel-crate.png",
+    "badge": "Available to enquire",
+    "featured": true,
     "variants": [
       {
-        "id": "backpack-standard",
-        "name": "Standard (Cats up to 7 kg)",
-        "weightOrSize": "One Size",
-        "price": 1690,
+        "id": "crate-standard",
+        "name": "Standard (Cats & Small Dogs)",
+        "weightOrSize": "48 x 32 x 30 cm",
+        "price": 1750,
+        "inStock": true
+      },
+      {
+        "id": "crate-large",
+        "name": "Large (Medium Dogs up to 15 kg)",
+        "weightOrSize": "60 x 40 x 38 cm",
+        "price": 2450,
         "inStock": true
       }
     ]

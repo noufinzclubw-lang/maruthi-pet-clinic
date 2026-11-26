@@ -66,7 +66,7 @@ export default function AboutSection() {
                 className="bg-surface rounded-card border border-border hover:border-sage-300 transition-all duration-200 overflow-hidden flex flex-col justify-between"
               >
                 {/* Doctor Portrait */}
-                <div className="relative aspect-[4/3] w-full bg-white overflow-hidden">
+                <div className="relative aspect-[3/4] sm:aspect-[4/5] w-full bg-surface-subtle overflow-hidden">
                   <Image
                     src={doctor.image}
                     alt={doctor.name}

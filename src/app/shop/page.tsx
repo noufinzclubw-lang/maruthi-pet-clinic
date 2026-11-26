@@ -234,23 +234,23 @@ export default function ShopPage() {
                     className="group bg-white rounded-card border border-border hover:border-sage-300 transition-all duration-200 flex flex-col justify-between overflow-hidden hover:shadow-card"
                   >
                     {/* Image & Badges */}
-                    <div className="relative aspect-square w-full bg-surface-subtle overflow-hidden">
+                    <div className="relative aspect-square w-full bg-[#FAFAF9] overflow-hidden">
                       <Image
                         src={product.image}
                         alt={product.name}
                         fill
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                        className="object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                        className="object-contain p-4 group-hover:scale-[1.03] transition-transform duration-300"
                       />
                       <div className="absolute top-3 left-3 flex flex-col gap-1 z-10">
                         {product.badge && (
-                          <span className="bg-sage text-white text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
+                          <span className="bg-[#EAF3EE] text-sage text-[10.5px] font-medium px-2.5 py-0.5 rounded-full border border-sage-200/80 shadow-xs">
                             {product.badge}
                           </span>
                         )}
                       </div>
                       <div className="absolute top-3 right-3 z-10">
-                        <span className="bg-white/90 backdrop-blur-sm text-[10px] font-medium text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-full">
+                        <span className="bg-white/95 backdrop-blur-sm text-[10px] font-medium text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-full">
                           In Stock
                         </span>
                       </div>

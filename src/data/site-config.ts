@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
       experience: "Clinical veterinary practice, soft-tissue surgeries & emergency trauma care.",
       bio: "Dr. Kamesh Kannan brings experienced, patient-centric care to dogs, cats, and small animals. His calm bedside manner and surgical precision ensure your pets receive the safest, kindest medical treatment.",
       specialties: ["General Medicine", "Soft Tissue Surgery", "Parasite Management", "Pet Nutrition"],
-      image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+      image: "/images/doctors/dr-kamesh-kannan.png",
     },
     {
       name: "Dr. Neema Cherian",
